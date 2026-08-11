@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "slopeconnector_surface_refine",
+  "version": "${version}",
+  "name": "Slope Connector Model Pipeline — 0.9.36 Bank-free Elevation / Unified Collision / Pane Connection",
+  "description": "Keeps the 0.9.23 controls intact; elevation ribbons use a bank-free horizontal width frame plus a 7th-order smootherstep, final trim keeps only true source remainder, main holders no longer receive duplicate collision proxies, proxy ray targeting/lifecycle are cleaned up, and ordinary panes/iron bars really connect to matching skinned arc endpoints.",
+  "authors": [
+    "OpenAI"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.slopeconnector.surface.SurfaceRefineMod",
+      "com.slopeconnector.model.ModelSystemMod"
+    ],
+    "client": [
+      "com.slopeconnector.surface.client.SurfaceRefineClient",
+      "com.slopeconnector.model.client.ModelSystemClient"
+    ]
+  },
+  "mixins": [
+    "slopeconnector_surface_refine.mixins.json",
+    "slopeconnector_elevation.mixins.json"
+  ],
+  "jars": [
+    {
+      "file": "META-INF/jars/slopeconnector-0.9.19.jar"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "slopeconnector_connected": "=0.9.19-uv-unwrap-smooth-endpoint"
+  },
+  "suggests": {
+    "conquest": ">=1.5.2"
+  }
+}

@@ -1,0 +1,19 @@
+0.9.36 local verification
+
+Passed:
+- all existing 0.9.23–0.9.35.2 regression suites
+- 7th-order smootherstep finite-segment Java harness
+- elevation width axis forced world-horizontal in generated prisms and ArcStationFrames
+- elevation endpoint avoids cardinal re-snap
+- main holder duplicate collision-proxy rejection
+- proxy empty outline + empty raycast shape
+- group proxy cleanup/rebuild lifecycle after visible holder break
+- last-holder group proxy cleanup
+- final 3D trim remaining-source-only collision
+- trim voxel resolution 16
+- Pane/iron-bar endpoint placement + neighbor connection bridge
+- connected endpoint deeper inset-cap culling
+- JSON / bundled API / parser-level checks
+
+Environment limitation:
+No complete mapped Fabric/Minecraft Loom compile classpath is available in this container. Final clean build must run through the included Actions workflow or a complete Fabric 1.20.1 dev environment.
